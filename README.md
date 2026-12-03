@@ -46,8 +46,9 @@ main.go             Application entry point
 cd todo
 go build -o todo . 
 ./todo list
-The database is created automatically on first run at `~/.config/todo/todo.db` (Linux; the equivalent config directory on macOS/Windows).
 ```
+The database is created automatically on first run at `~/.config/todo/todo.db` (Linux; the equivalent config directory on macOS/Windows).
+
 
 ## Schema
 ```sql
