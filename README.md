@@ -40,13 +40,16 @@ cmd/                Command definitions (root, add, list, complete, delete)
 internal/
   database/         Database type, connection, and SQL methods
 main.go             Application entry point
-list_database.db    SQLite database file
 ```
 ## Running
 ```
-go build -o todo
+cd todo
+go build -o todo . 
 ./todo list
 ```
+The database is created automatically on first run at `~/.config/todo/todo.db` (Linux; the equivalent config directory on macOS/Windows).
+
+
 ## Schema
 ```sql
 CREATE TABLE lists (
