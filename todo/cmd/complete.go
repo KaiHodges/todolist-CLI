@@ -9,10 +9,10 @@ import (
 
 // completeCmd represents the complete command
 var completeCmd = &cobra.Command{
-	Use:     "complete",
+	Use:     "complete <id>",
 	Short:   "Mark a task as completed",
 	Long:    "Mark the task with the given ID as completed. Use 'todo list' to see task IDs.",
-	Example: " todo complete 1",
+	Example: "  todo complete 1",
 	Args:    cobra.ExactArgs(1),
 	Run: func(cmd *cobra.Command, args []string) {
 		arg, err := strconv.Atoi(args[0])

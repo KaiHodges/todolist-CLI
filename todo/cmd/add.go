@@ -7,7 +7,7 @@ import (
 
 // addCmd represents the add command
 var addCmd = &cobra.Command{
-	Use:     "add",
+	Use:     "add <task>",
 	Short:   "Add a task to the to-do list",
 	Example: `  todo add "buy milk"`,
 	Args:    cobra.MinimumNArgs(1),

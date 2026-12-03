@@ -12,7 +12,7 @@ var deleteCmd = &cobra.Command{
 	Use:     "delete <id>",
 	Short:   "Delete a task",
 	Long:    "Permanently delete the task with the given ID. Use 'todo list' to see task IDs.",
-	Example: " todo delete 1",
+	Example: "  todo delete 1",
 	Args:    cobra.ExactArgs(1),
 	Run: func(cmd *cobra.Command, args []string) {
 		arg, err := strconv.Atoi(args[0])
